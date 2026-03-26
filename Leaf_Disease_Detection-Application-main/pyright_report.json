@@ -1,0 +1,430 @@
+{
+    "version": "1.1.408",
+    "time": "1773999885399",
+    "generalDiagnostics": [
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_default_admin.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"ColumnElement[bool]\"\n  Method __bool__ for type \"ColumnElement[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 23,
+                    "character": 11
+                },
+                "end": {
+                    "line": 23,
+                    "character": 41
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_default_admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"hashed_password\" for class \"User\"\n  Expression of type \"str\" cannot be assigned to attribute \"hashed_password\" of class \"User\"\n    \"str\" is not assignable to \"Column[str]\"",
+            "range": {
+                "start": {
+                    "line": 24,
+                    "character": 14
+                },
+                "end": {
+                    "line": 24,
+                    "character": 29
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_reflecting_user.py",
+            "severity": "error",
+            "message": "Argument of type \"bool\" cannot be assigned to parameter \"criterion\" of type \"_ColumnExpressionArgument[bool]\" in function \"filter\"\n  Type \"bool\" is not assignable to type \"_ColumnExpressionArgument[bool]\"\n    \"bool\" is not assignable to \"ColumnElement[bool]\"\n    \"bool\" is incompatible with protocol \"_HasClauseElement[bool]\"\n      \"__clause_element__\" is not present\n    \"bool\" is not assignable to \"SQLCoreOperations[bool]\"\n    \"bool\" is not assignable to \"ExpressionElementRole[bool]\"\n    \"bool\" is not assignable to \"TypedColumnsClauseRole[bool]\"\n    Type \"bool\" is not assignable to type \"() -> ColumnElement[bool]\"\n  ...",
+            "range": {
+                "start": {
+                    "line": 12,
+                    "character": 29
+                },
+                "end": {
+                    "line": 12,
+                    "character": 62
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_reflecting_user.py",
+            "severity": "error",
+            "message": "\"db\" is possibly unbound",
+            "range": {
+                "start": {
+                    "line": 27,
+                    "character": 4
+                },
+                "end": {
+                    "line": 27,
+                    "character": 6
+                }
+            },
+            "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_soha_admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"hashed_password\" for class \"User\"\n  Expression of type \"str\" cannot be assigned to attribute \"hashed_password\" of class \"User\"\n    \"str\" is not assignable to \"Column[str]\"",
+            "range": {
+                "start": {
+                    "line": 28,
+                    "character": 17
+                },
+                "end": {
+                    "line": 28,
+                    "character": 32
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\add_soha_admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"is_admin\" for class \"User\"\n  Expression of type \"Literal[True]\" cannot be assigned to attribute \"is_admin\" of class \"User\"\n    \"Literal[True]\" is not assignable to \"Column[bool]\"",
+            "range": {
+                "start": {
+                    "line": 29,
+                    "character": 17
+                },
+                "end": {
+                    "line": 29,
+                    "character": 25
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"email\" for class \"User\"\n  Expression of type \"str\" cannot be assigned to attribute \"email\" of class \"User\"\n    \"str\" is not assignable to \"Column[str]\"",
+            "range": {
+                "start": {
+                    "line": 101,
+                    "character": 9
+                },
+                "end": {
+                    "line": 101,
+                    "character": 14
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"is_admin\" for class \"User\"\n  Expression of type \"bool\" cannot be assigned to attribute \"is_admin\" of class \"User\"\n    \"bool\" is not assignable to \"Column[bool]\"",
+            "range": {
+                "start": {
+                    "line": 103,
+                    "character": 9
+                },
+                "end": {
+                    "line": 103,
+                    "character": 17
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"is_active\" for class \"User\"\n  Expression of type \"bool\" cannot be assigned to attribute \"is_active\" of class \"User\"\n    \"bool\" is not assignable to \"Column[bool]\"",
+            "range": {
+                "start": {
+                    "line": 106,
+                    "character": 13
+                },
+                "end": {
+                    "line": 106,
+                    "character": 22
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"hashed_password\" for class \"User\"\n  Expression of type \"str\" cannot be assigned to attribute \"hashed_password\" of class \"User\"\n    \"str\" is not assignable to \"Column[str]\"",
+            "range": {
+                "start": {
+                    "line": 109,
+                    "character": 13
+                },
+                "end": {
+                    "line": 109,
+                    "character": 28
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "No overloads for \"join\" match the provided arguments",
+            "range": {
+                "start": {
+                    "line": 167,
+                    "character": 20
+                },
+                "end": {
+                    "line": 167,
+                    "character": 59
+                }
+            },
+            "rule": "reportCallIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\admin.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"paths\" of type \"StrPath\" in function \"join\"\n  Type \"str | None\" is not assignable to type \"StrPath\"\n    Type \"None\" is not assignable to type \"StrPath\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is incompatible with protocol \"PathLike[str]\"\n        \"__fspath__\" is not present",
+            "range": {
+                "start": {
+                    "line": 167,
+                    "character": 45
+                },
+                "end": {
+                    "line": 167,
+                    "character": 58
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\auth.py",
+            "severity": "error",
+            "message": "Type \"Any | None\" is not assignable to declared type \"str\"\n  Type \"Any | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+            "range": {
+                "start": {
+                    "line": 22,
+                    "character": 24
+                },
+                "end": {
+                    "line": 22,
+                    "character": 42
+                }
+            },
+            "rule": "reportAssignmentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\auth.py",
+            "severity": "error",
+            "message": "Invalid conditional operand of type \"Column[bool] | Literal[False]\"\n  Method __bool__ for type \"Column[bool]\" returns type \"NoReturn\" rather than \"bool\"",
+            "range": {
+                "start": {
+                    "line": 48,
+                    "character": 7
+                },
+                "end": {
+                    "line": 48,
+                    "character": 70
+                }
+            },
+            "rule": "reportGeneralTypeIssues"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\api\\feedback.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"is_read\" for class \"Feedback\"\n  Expression of type \"Literal[True]\" cannot be assigned to attribute \"is_read\" of class \"Feedback\"\n    \"Literal[True]\" is not assignable to \"Column[bool]\"",
+            "range": {
+                "start": {
+                    "line": 30,
+                    "character": 13
+                },
+                "end": {
+                    "line": 30,
+                    "character": 20
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\db\\database.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"url\" of type \"str | URL\" in function \"create_engine\"\n  Type \"str | None\" is not assignable to type \"str | URL\"\n    Type \"None\" is not assignable to type \"str | URL\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"URL\"",
+            "range": {
+                "start": {
+                    "line": 15,
+                    "character": 23
+                },
+                "end": {
+                    "line": 15,
+                    "character": 35
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\test_ml.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"model\" for class \"MLService\"\n  Attribute \"model\" is unknown",
+            "range": {
+                "start": {
+                    "line": 5,
+                    "character": 18
+                },
+                "end": {
+                    "line": 5,
+                    "character": 23
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\train_model.py",
+            "severity": "warning",
+            "message": "Import \"tensorflow.keras\" could not be resolved from source",
+            "range": {
+                "start": {
+                    "line": 3,
+                    "character": 5
+                },
+                "end": {
+                    "line": 3,
+                    "character": 21
+                }
+            },
+            "rule": "reportMissingModuleSource"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\train_model.py",
+            "severity": "warning",
+            "message": "Import \"tensorflow.keras.layers\" could not be resolved from source",
+            "range": {
+                "start": {
+                    "line": 3,
+                    "character": 29
+                },
+                "end": {
+                    "line": 3,
+                    "character": 35
+                }
+            },
+            "rule": "reportMissingModuleSource"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\app\\train_model.py",
+            "severity": "warning",
+            "message": "Import \"tensorflow.keras.models\" could not be resolved from source",
+            "range": {
+                "start": {
+                    "line": 3,
+                    "character": 37
+                },
+                "end": {
+                    "line": 3,
+                    "character": 43
+                }
+            },
+            "rule": "reportMissingModuleSource"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\check_tables.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"url\" of type \"str | URL\" in function \"create_engine\"\n  Type \"str | None\" is not assignable to type \"str | URL\"\n    Type \"None\" is not assignable to type \"str | URL\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"URL\"",
+            "range": {
+                "start": {
+                    "line": 6,
+                    "character": 23
+                },
+                "end": {
+                    "line": 6,
+                    "character": 35
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\create_admin.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"url\" of type \"str | URL\" in function \"create_engine\"\n  Type \"str | None\" is not assignable to type \"str | URL\"\n    Type \"None\" is not assignable to type \"str | URL\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"URL\"",
+            "range": {
+                "start": {
+                    "line": 16,
+                    "character": 23
+                },
+                "end": {
+                    "line": 16,
+                    "character": 35
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\drop_legacy.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"url\" of type \"str | URL\" in function \"create_engine\"\n  Type \"str | None\" is not assignable to type \"str | URL\"\n    Type \"None\" is not assignable to type \"str | URL\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"URL\"",
+            "range": {
+                "start": {
+                    "line": 6,
+                    "character": 23
+                },
+                "end": {
+                    "line": 6,
+                    "character": 35
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\make_admin.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"is_admin\" for class \"User\"\n  Expression of type \"Literal[True]\" cannot be assigned to attribute \"is_admin\" of class \"User\"\n    \"Literal[True]\" is not assignable to \"Column[bool]\"",
+            "range": {
+                "start": {
+                    "line": 12,
+                    "character": 17
+                },
+                "end": {
+                    "line": 12,
+                    "character": 25
+                }
+            },
+            "rule": "reportAttributeAccessIssue"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\update_users_table.py",
+            "severity": "error",
+            "message": "Argument of type \"str | None\" cannot be assigned to parameter \"url\" of type \"str | URL\" in function \"create_engine\"\n  Type \"str | None\" is not assignable to type \"str | URL\"\n    Type \"None\" is not assignable to type \"str | URL\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"URL\"",
+            "range": {
+                "start": {
+                    "line": 6,
+                    "character": 23
+                },
+                "end": {
+                    "line": 6,
+                    "character": 35
+                }
+            },
+            "rule": "reportArgumentType"
+        },
+        {
+            "file": "c:\\Users\\soha\\OneDrive\\Desktop\\LeafDieasesDetection-final\\Leaf_Disease_Detection-Application-main\\backend\\verify_soha.py",
+            "severity": "error",
+            "message": "Argument of type \"Column[str]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  \"Column[str]\" is incompatible with protocol \"Sized\"\n    \"__len__\" is not present",
+            "range": {
+                "start": {
+                    "line": 13,
+                    "character": 30
+                },
+                "end": {
+                    "line": 13,
+                    "character": 50
+                }
+            },
+            "rule": "reportArgumentType"
+        }
+    ],
+    "summary": {
+        "filesAnalyzed": 35,
+        "errorCount": 23,
+        "warningCount": 3,
+        "informationCount": 0,
+        "timeInSec": 7.318
+    }
+}
+

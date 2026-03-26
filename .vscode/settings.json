@@ -1,0 +1,8 @@
+{
+    "python.analysis.extraPaths": [
+        "./Leaf_Disease_Detection-Application-main/backend"
+    ],
+    "python.autoComplete.extraPaths": [
+        "./Leaf_Disease_Detection-Application-main/backend"
+    ]
+}

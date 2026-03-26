@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+venv/
+__pycache__/
+*.pyc
+.env
+dataset/
+dataset_extracted/
+uploads/
+*.JPG
+*.jpg
+*.png
